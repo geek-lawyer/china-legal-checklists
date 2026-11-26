@@ -1,6 +1,6 @@
 # 萍乡申请劳动仲裁，需要准备哪些证据？
 
-领域：劳动仲裁 · 核对日期：2026-07-17 · [网页版](https://brbrhu.com/pingxiang-lawyer/guides/labor-arbitration-evidence-checklist/)
+领域：劳动仲裁 · 核对日期：2026-07-17 · [网页版](https://brbrhu.com/pingxiang-lawyer/guides/labor-arbitration-evidence-checklist/) · [English](../en/checklists/02-labor-arbitration-evidence-checklist.md)
 
 江西萍乡劳动仲裁证据清单：劳动关系、工资考勤、解除经过、仲裁请求和一年仲裁时效的整理方法。
 

@@ -1,6 +1,6 @@
 # 萍乡合同纠纷起诉前，履行、违约和时效证据怎样整理？
 
-领域：合同纠纷 · 核对日期：2026-07-17 · [网页版](https://brbrhu.com/pingxiang-lawyer/guides/contract-dispute-evidence-checklist/)
+领域：合同纠纷 · 核对日期：2026-07-17 · [网页版](https://brbrhu.com/pingxiang-lawyer/guides/contract-dispute-evidence-checklist/) · [English](../en/checklists/07-contract-dispute-evidence-checklist.md)
 
 江西萍乡合同纠纷准备清单：确认交易主体和合同版本，重建履行与违约时间线，计算请求并核对三年诉讼时效。
 

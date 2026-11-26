@@ -1,6 +1,6 @@
 # 萍乡发现商标或著作权侵权，电子证据怎样固定？
 
-领域：知识产权 · 核对日期：2026-07-17 · [网页版](https://brbrhu.com/pingxiang-lawyer/guides/intellectual-property-infringement-evidence-checklist/)
+领域：知识产权 · 核对日期：2026-07-17 · [网页版](https://brbrhu.com/pingxiang-lawyer/guides/intellectual-property-infringement-evidence-checklist/) · [English](../en/checklists/09-intellectual-property-infringement-evidence-checklist.md)
 
 江西萍乡知识产权取证指南：先证明权利基础，再完整记录网页、账号、商品、交易与侵权规模，谨慎选择公证或第三方存证。
 

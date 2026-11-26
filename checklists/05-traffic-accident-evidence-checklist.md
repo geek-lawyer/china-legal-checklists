@@ -1,6 +1,6 @@
 # 萍乡发生交通事故后，责任、医疗和保险材料怎样保存？
 
-领域：交通事故 · 核对日期：2026-07-17 · [网页版](https://brbrhu.com/pingxiang-lawyer/guides/traffic-accident-evidence-checklist/)
+领域：交通事故 · 核对日期：2026-07-17 · [网页版](https://brbrhu.com/pingxiang-lawyer/guides/traffic-accident-evidence-checklist/) · [English](../en/checklists/05-traffic-accident-evidence-checklist.md)
 
 江西萍乡交通事故处理清单：现场与责任认定、完整医疗资料、误工护理凭证、车辆保险和赔偿主体的整理方法。
 

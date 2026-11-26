@@ -1,6 +1,6 @@
 # 萍乡家属收到刑事拘留通知后，先做什么？
 
-领域：刑事辩护 · 核对日期：2026-07-17 · [网页版](https://brbrhu.com/pingxiang-lawyer/guides/criminal-detention-family-checklist/)
+领域：刑事辩护 · 核对日期：2026-07-17 · [网页版](https://brbrhu.com/pingxiang-lawyer/guides/criminal-detention-family-checklist/) · [English](../en/checklists/01-criminal-detention-family-checklist.md)
 
 面向江西萍乡刑事案件家属的行动清单：核对拘留通知、记录程序信息、准备律师会见所需线索，并避免毁损证据、串供和诈骗风险。
 

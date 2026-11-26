@@ -1,6 +1,6 @@
 # 萍乡提起行政诉讼，起诉期限和材料怎样核对？
 
-领域：行政诉讼 · 核对日期：2026-07-17 · [网页版](https://brbrhu.com/pingxiang-lawyer/guides/administrative-litigation-deadline-checklist/)
+领域：行政诉讼 · 核对日期：2026-07-17 · [网页版](https://brbrhu.com/pingxiang-lawyer/guides/administrative-litigation-deadline-checklist/) · [English](../en/checklists/06-administrative-litigation-deadline-checklist.md)
 
 江西萍乡行政诉讼准备清单：先判断复议前置，再核对六个月、十五日等期限，保存行政文书、送达和履职申请证据。
 

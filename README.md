@@ -24,13 +24,13 @@
 - **哪些地方不能机械套用**：期限、管辖和个案差异。
 - **法律依据与公开来源**：指向国家法律法规数据库等公开来源，并注明相关条文。
 
-`data/checklists.zh.json` 是同一份内容的结构化数据，方便做成表单、小程序或检索库。
+`data/checklists.zh.json`（英文为 `data/checklists.en.json`）是同一份内容的结构化数据，方便做成表单、小程序或检索库。
 
 ## 核对与更新
 
 全部清单于 2026-07-17 核对。法律、司法解释和地方办事要求会变，使用前请按清单里的链接确认现行文本。发现条文已修订、链接失效或表述有误，请提 Issue，写明是哪一份清单、哪一句、依据是什么。
 
-网页版在 [brbrhu.com/pingxiang-lawyer/guides](https://brbrhu.com/pingxiang-lawyer/guides/)。目前只有中文。
+网页版在 [brbrhu.com/pingxiang-lawyer/guides](https://brbrhu.com/pingxiang-lawyer/guides/)。英文译本在 [`en/`](en/checklists/)，与中文不一致时以中文为准。
 
 ## 作者与许可
 
@@ -40,7 +40,21 @@ Copyright © 2026 胡泽贤（George Hu）。[CC BY-NC-SA 4.0](LICENSE)：注明
 
 ## English
 
-Nine practical checklists (in Chinese) for people facing a legal matter in mainland China for the first time: criminal detention, labour arbitration, work injury, divorce, traffic accidents, administrative litigation, contract disputes, civil litigation and IP infringement. Each one gives the first steps, the documents to bring, the limits of the general rule, and links to the official text of the law. Reviewed on 2026-07-17; written against practice in Pingxiang, Jiangxi.
+Nine practical checklists for people facing a legal matter in mainland China for the first time. Each one gives the first steps, the documents to bring, the limits of the general rule, and links to the official text of the law. Written against practice in Pingxiang, Jiangxi, and reviewed on 2026-07-17.
+
+| # | Area | Checklist |
+|---|---|---|
+| 1 | Criminal defence | [What should a family do first after a criminal-detention notice in Pingxiang?](en/checklists/01-criminal-detention-family-checklist.md) |
+| 2 | Labour arbitration | [What evidence should be prepared for labour arbitration in Pingxiang?](en/checklists/02-labor-arbitration-evidence-checklist.md) |
+| 3 | Work injury | [After a work injury in Pingxiang: how should deadlines and materials be organised?](en/checklists/03-work-injury-application-timeline.md) |
+| 4 | Divorce | [Before an agreed divorce in Pingxiang: children, property and debts](en/checklists/04-divorce-agreement-checklist.md) |
+| 5 | Traffic accident | [After a traffic accident in Pingxiang: preserving responsibility, treatment and insurance records](en/checklists/05-traffic-accident-evidence-checklist.md) |
+| 6 | Administrative litigation | [Administrative litigation in Pingxiang: checking deadlines and remedies](en/checklists/06-administrative-litigation-deadline-checklist.md) |
+| 7 | Contract disputes | [Contract disputes in Pingxiang: organising the evidence](en/checklists/07-contract-dispute-evidence-checklist.md) |
+| 8 | Civil litigation | [Civil litigation in Pingxiang: preserving evidence and property](en/checklists/08-civil-litigation-preservation-checklist.md) |
+| 9 | Intellectual property | [Intellectual-property infringement: how to preserve evidence in Pingxiang](en/checklists/09-intellectual-property-infringement-evidence-checklist.md) |
+
+The English files are translations of the Chinese originals. Where the two differ, the Chinese text prevails. Several regulations and judicial interpretations have no official English title; those names are working translations, with the Chinese title given in brackets. If a term or a sentence reads wrongly, please open an issue.
 
 ---
 

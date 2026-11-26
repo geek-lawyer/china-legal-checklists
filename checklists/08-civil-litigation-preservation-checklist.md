@@ -1,6 +1,6 @@
 # 萍乡准备民事诉讼，证据目录和财产保全怎样整理？
 
-领域：民事诉讼 · 核对日期：2026-07-17 · [网页版](https://brbrhu.com/pingxiang-lawyer/guides/civil-litigation-preservation-checklist/)
+领域：民事诉讼 · 核对日期：2026-07-17 · [网页版](https://brbrhu.com/pingxiang-lawyer/guides/civil-litigation-preservation-checklist/) · [English](../en/checklists/08-civil-litigation-preservation-checklist.md)
 
 江西萍乡民事诉讼准备清单：明确请求与被告、核对管辖和时效、建立证据目录，并区分财产线索与保全条件。
 

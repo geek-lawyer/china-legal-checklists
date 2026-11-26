@@ -1,6 +1,6 @@
 # 萍乡发生工伤后，申请期限和材料怎样整理？
 
-领域：工伤 · 核对日期：2026-07-17 · [网页版](https://brbrhu.com/pingxiang-lawyer/guides/work-injury-application-timeline/)
+领域：工伤 · 核对日期：2026-07-17 · [网页版](https://brbrhu.com/pingxiang-lawyer/guides/work-injury-application-timeline/) · [English](../en/checklists/03-work-injury-application-timeline.md)
 
 江西萍乡工伤认定实用指南：单位三十日、职工等主体一年申请期限，以及事故、劳动关系和医疗材料的保存方法。
 

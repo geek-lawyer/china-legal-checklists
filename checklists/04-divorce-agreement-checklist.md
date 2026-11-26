@@ -1,6 +1,6 @@
 # 萍乡协议离婚前，子女、财产和债务怎样写清楚？
 
-领域：离婚 · 核对日期：2026-07-17 · [网页版](https://brbrhu.com/pingxiang-lawyer/guides/divorce-agreement-checklist/)
+领域：离婚 · 核对日期：2026-07-17 · [网页版](https://brbrhu.com/pingxiang-lawyer/guides/divorce-agreement-checklist/) · [English](../en/checklists/04-divorce-agreement-checklist.md)
 
 江西萍乡协议离婚准备清单：子女抚养探望、房产账户、共同债务、履行节点和离婚登记冷静期。
 
